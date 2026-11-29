@@ -241,7 +241,7 @@ prometheus.scrape "pihole" {
   -top_clients_count uint (default 10)
 
 # Address and port the exporter listens on
-  -bind_addr string (default "0.0.0.0")
+  -bind_addr string (default "")
   -port uint (default 9617)
 
 # Accept any certificate and skip hostname checks: do NOT use on untrusted networks!

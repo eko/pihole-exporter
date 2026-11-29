@@ -52,7 +52,7 @@ func getDefaultEnvConfig() *EnvConfig {
 		PIHolePort:          []uint16{80},
 		PIHolePassword:      []string{},
 		PIHolePasswordFile:  []string{},
-		BindAddr:            "0.0.0.0",
+		BindAddr:            "",
 		Port:                9617,
 		Timeout:             DefaultTimeout,
 		SkipTLSVerification: false,

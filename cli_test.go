@@ -89,7 +89,7 @@ func TestHealthcheck(t *testing.T) {
 			port, err := strconv.Atoi(portStr)
 			require.NoError(t, err)
 
-			err = healthcheck(&config.EnvConfig{BindAddr: "0.0.0.0", Port: uint16(port)})
+			err = healthcheck(&config.EnvConfig{BindAddr: "", Port: uint16(port)})
 			if testCase.wantErr {
 				assert.Error(t, err)
 			} else {
