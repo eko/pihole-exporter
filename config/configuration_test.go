@@ -357,7 +357,7 @@ func TestLoadConfigEnvVars(t *testing.T) {
 	t.Setenv("PIHOLE_HOSTNAME", "env.pi.hole")
 	t.Setenv("PIHOLE_PORT", "8443")
 	t.Setenv("PIHOLE_PASSWORD", "env_secret")
-	t.Setenv("BIND_ADDR", "0.0.0.0")
+	t.Setenv("BIND_ADDR", "")
 	t.Setenv("PORT", "9001")
 	t.Setenv("TIMEOUT", "15s")
 	t.Setenv("SKIP_TLS_VERIFICATION", "true")
@@ -369,7 +369,7 @@ func TestLoadConfigEnvVars(t *testing.T) {
 		PIHolePort:          []uint16{8443},
 		PIHolePassword:      []string{"env_secret"},
 		PIHolePasswordFile:  []string{},
-		BindAddr:            "0.0.0.0",
+		BindAddr:            "",
 		Port:                9001,
 		Timeout:             15 * time.Second,
 		SkipTLSVerification: true,
@@ -432,7 +432,7 @@ func TestLoadConfigDefaults(t *testing.T) {
 			PIHolePort:          []uint16{80},
 			PIHolePassword:      []string{},
 			PIHolePasswordFile:  []string{},
-			BindAddr:            "0.0.0.0",
+			BindAddr:            "",
 			Port:                9617,
 			Timeout:             5 * time.Second,
 			SkipTLSVerification: false,
